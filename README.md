@@ -105,3 +105,7 @@ node tools/smoke.mjs --scene test --input hand --video out/fixtures/fist.y4m --w
 Performance: quality is `high` on desktop and `low` on phones. It steps down by itself
 if the frame rate stays low (unless you picked a quality in the Controls panel), and huge
 HiDPI screens are drawn at about 3.5 megapixels. Force it with `?quality=low|medium|high`.
+
+## License
+
+[MIT](LICENSE). The photo of me in `assets/face` isn't included, so please use your own. The libraries in `vendor/` keep their own licenses.
