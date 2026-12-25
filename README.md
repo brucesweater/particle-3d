@@ -1,5 +1,9 @@
 # Particle 3D
 
+**Try it: <https://brucesweater.github.io/particle-3d/>** (allow the camera, or use a mouse)
+
+![Particle 3D](assets/og.jpg)
+
 Interactive 3D particle effects in the browser that you control with your hand in
 front of the webcam. No typing needed: point, pinch, make a fist, open your palm or
 swipe.
@@ -56,12 +60,6 @@ node tools/serve.mjs        # then open http://localhost:8080
 
 Any static server works (e.g. `npx serve`) as long as it serves `.mjs` as JavaScript
 and `.wasm` as `application/wasm`.
-
-### Put it online with GitHub Pages
-
-1. On GitHub open **Settings → Pages**.
-2. Under **Build and deployment** choose **Deploy from a branch**, branch `main`, folder `/ (root)`, and **Save**.
-3. After a minute the site is live at `https://<your-user>.github.io/<repo-name>/`.
 
 Everything (three.js, MediaPipe, the hand model) is in `vendor/`, so the site does not
 depend on any CDN and also works where Google / jsDelivr are blocked.
